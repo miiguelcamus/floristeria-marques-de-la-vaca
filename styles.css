@@ -255,18 +255,18 @@ body:not([data-page="index.html"]) .cab .menu,body:not([data-page="index.html"])
 .pres .btn-claro{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
 
 /* tienda */
-.visita{padding:clamp(110px,12vw,150px) 0 60px}
+.visita{padding:clamp(100px,10vw,124px) 0 40px}
 .vi-g{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(24px,4vw,56px);align-items:stretch}
-.vi-t h1{font-size:clamp(2.4rem,5vw,4.2rem);font-weight:400;font-variation-settings:"SOFT" 100,"WONK" 1;color:var(--salon)}
-.vi-dir{font-size:1.15rem;margin-bottom:.9em}.vi-dir small{color:var(--tinta-2);font-size:.9rem}
-.vi-t .estado{background:var(--salon);color:var(--crema);margin-bottom:18px}
+.vi-t h1{font-size:clamp(2.2rem,4vw,3.4rem);font-weight:400;font-variation-settings:"SOFT" 100,"WONK" 1;color:var(--salon)}
+.vi-dir{font-size:1.08rem;margin-bottom:.7em}.vi-dir small{color:var(--tinta-2);font-size:.9rem}
+.vi-t .estado{background:var(--salon);color:var(--crema);margin-bottom:12px}
 .hor{list-style:none;margin:0;padding:0}
-.hor li{display:flex;justify-content:space-between;gap:16px;padding:10px 12px;border-bottom:1px solid rgba(23,50,48,.12);border-radius:8px}
+.hor li{display:flex;justify-content:space-between;gap:16px;padding:5px 12px;font-size:.95rem;border-bottom:1px solid rgba(23,50,48,.12);border-radius:8px}
 .hor li.hoy{background:rgba(142,31,51,.09);font-weight:600;color:var(--lacre)}
-.mapa{position:relative;min-height:440px;border-radius:20px;overflow:hidden;box-shadow:0 30px 60px -36px rgba(30,20,10,.7);background:var(--papel-2)}
+.mapa{position:relative;min-height:320px;border-radius:20px;overflow:hidden;box-shadow:0 30px 60px -36px rgba(30,20,10,.7);background:var(--papel-2)}
 .mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .mapa-ir{position:absolute;left:14px;bottom:14px;background:rgba(14,34,32,.7)}
-@media (max-width:860px){.vi-g{grid-template-columns:1fr}.mapa{min-height:340px}}
+@media (max-width:860px){.vi-g{grid-template-columns:1fr}.mapa{min-height:280px}}
 .contacta{padding:20px 0 clamp(60px,8vw,100px)}
 .ct-g{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start;padding:clamp(26px,4vw,44px);border-radius:26px;background:var(--grano),radial-gradient(60% 80% at 90% 0,#2b5a55,transparent 70%),linear-gradient(140deg,#1b3b38,#0f2321);color:var(--crema)}
 .ct-t p{color:#d5ccbe}
