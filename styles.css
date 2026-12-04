@@ -278,6 +278,9 @@ body:not([data-page="index.html"]) .cab .menu,body:not([data-page="index.html"])
 .ct-i{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.14);flex:none}
 .ct-i svg{width:22px;height:22px}
 .ct-wa .ct-i{background:#25d366;color:#fff}
+.ct-tel .ct-i{background:#2f7cf6;color:#fff}
+.ct-ig .ct-i{background:radial-gradient(circle at 30% 107%,#fdf497 0,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%);color:#fff}
+.mapa-ir svg{color:#ff5a4e}
 .ct-x{display:flex;flex-direction:column;min-width:0}.ct-x b{font-size:1.08rem}.ct-x small{color:#cfc6b8}
 @media (max-width:860px){.ct-g{grid-template-columns:1fr}}
 @media (max-width:520px){.ct-l{grid-template-columns:1fr}}
