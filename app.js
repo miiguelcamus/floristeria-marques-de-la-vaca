@@ -76,7 +76,7 @@
   // parallax de cabecera
   $$('[data-parallax]').forEach(function (el) {
     if (reduce) return;
-    tareas.push(function () { var r = el.parentNode.getBoundingClientRect(); if (r.bottom < 0) return; el.style.transform = 'translate3d(0,' + (-r.top * .1).toFixed(1) + 'px,0)'; });
+    tareas.push(function () { var r = el.parentNode.getBoundingClientRect(); if (r.bottom < 0) return; el.style.transform = 'translate3d(0,' + (-r.top * .15).toFixed(1) + 'px,0)'; });
   });
 
   var pend = false;
